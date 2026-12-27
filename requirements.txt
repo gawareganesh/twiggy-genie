@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+supabase
+google-genai
+mcp
+pydantic
+python-dotenv
+httpx
+pytest
